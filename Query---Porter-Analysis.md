@@ -2,6 +2,8 @@ Harold Daniels has made an initial request.
 
 See the link for the project: https://github.com/jwnich93/Operations-Analysis-and-Reporting/issues/2 
 
+See the file for viewing the queries: https://github.com/jwnich93/Operations-Analysis-and-Reporting/blob/master/Porter_Analysis.ipynb 
+
 ### Preliminary Planning Steps
 
 ### ETL Process for SYS2 Data
